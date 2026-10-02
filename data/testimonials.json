@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "name": "sarvesh",
+    "role": "varanasi to gorakhpur",
+    "comment": "It was an amazing experience with this travels agency",
+    "rating": 4,
+    "created_at": "Sep 28, 2026"
+  },
+  {
+    "id": 1,
+    "name": "Prashant singh",
+    "role": "varanasi to ayodhya",
+    "comment": "Best travels agency in varanasi , driver reached at proper time and neat and clean car",
+    "rating": 5,
+    "created_at": "Sep 28, 2026"
+  }
+]

@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Kashitriptravels - Best Taxi Service & Tour Operator in Varanasi, Ayodhya, Prayagraj & Sarnath. Book AC Cabs, Hotel Stay, VIP Ganga Aarti & Ghat Boat Rides at lowest rates.">
+  <title>Kashitriptravels</title>
+
+
+
+  <link rel="stylesheet" href="style.css">
+  
+
+
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+  <!-- Dark Background Overlay for Side Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- Top Header Bar -->
+  <header class="top-header">
+    <div class="top-header-left">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open Menu">
+        <i class="fa-solid fa-bars"></i>
+        <span>All</span>
+      </button>
+
+      <a href="#" class="logo">
+        <img class="car" src="assets/car.png" alt="Kashitriptravels Logo">
+        <i class="fa-solid fa-plane-departure"></i> Kashitriptravels
+      </a>
+    </div>
+
+    <div class="top-header-right">
+      <a href="https://wa.me/918858852339?text=Hi%20Kashitriptravels,%20I%20want%20to%20book%20a%20cab" target="_blank"
+        class="top-whatsapp-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+      <a href="tel:+918858852339" class="top-phone-btn"><i class="fa-solid fa-phone"></i> +91 8858852339</a>
+      <button class="btn-book-now" id="topBookBtn">
+        
+        <i class="fa-solid fa-bolt"></i> Book Now
+      </button>
+    </div>
+  </header>
+
+  <!-- Left Side Navigation Drawer -->
+  <nav class="side-navbar" id="side-navbar" aria-label="Side Navigation Drawer">
+    <button class="sidebar-close" id="sideCloseBtn" aria-label="Close Side Menu">&times;</button>
+
+    <!-- Drawer Menu Categories & Links -->
+    <div class="drawer-content">
+
+      <div class="drawer-section">
+        <div class="drawer-section-title">Trending Services</div>
+        <ul class="side-nav-links">
+          <li>
+            <a href="#home" class="nav-link">
+              <span><i class="fa-solid fa-house"></i> Home</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#cabs" class="nav-link">
+              <span><i class="fa-solid fa-car"></i> Car Booking</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#travel-booking" class="nav-link">
+              <span><i class="fa-solid fa-route"></i> Travel Booking</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="drawer-divider"></div>
+
+      <div class="drawer-section">
+        <div class="drawer-section-title">Stays & Experiences</div>
+        <ul class="side-nav-links">
+          <li>
+            <a href="#destinations" class="nav-link" data-filter="hotel">
+              <span><i class="fa-solid fa-hotel"></i> Hotel Booking</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#destinations" class="nav-link" data-filter="boat">
+              <span><i class="fa-solid fa-ship"></i> Boat Booking</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#destinations" class="nav-link" data-filter="temple">
+              <span><i class="fa-solid fa-gopuram"></i> Temple &amp; Darshan Tours</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="drawer-divider"></div>
+
+      <div class="drawer-section">
+        <div class="drawer-section-title">Account &amp; Support</div>
+        <ul class="side-nav-links">
+          <li>
+            <a href="#testimonials" class="nav-link">
+              <span><i class="fa-solid fa-user-check"></i> Reviews</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link">
+              <span><i class="fa-solid fa-envelope"></i> Contact Us</span>
+              <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Welcome To Kashitriptravels</h1>
+        <p>Explore handpicked luxury tours, sacred ghats &amp; ancient temples of Banaras.</p>
+        <button type="button" class="btn-primary open-booking-trigger" id="heroBookBtn"><i class="fa-solid fa-taxi"></i>
+          Book Taxi Now</button>
+      </div>
+
+      <!-- Floating Trust Strip overlaying bottom edge -->
+      <div class="hero-trust-bar">
+        <div class="trust-badge"><i class="fa-solid fa-bolt text-gold"></i> Instant Confirmation</div>
+        <div class="trust-badge"><i class="fa-solid fa-shield-halved text-blue"></i> No Advance Payment</div>
+        <div class="trust-badge"><i class="fa-solid fa-star text-gold"></i> 4.9 Star Service</div>
+        <div class="trust-badge"><i class="fa-solid fa-headset text-green"></i> 24/7 Support Desk</div>
+      </div>
+    </section>
+
+    <!-- Cab Service & Taxi Rates Section -->
+    <section class="cab-rates-section" id="cabs">
+      <div class="section-header">
+        <h2>Cab in Varanasi | Taxi Service in Varanasi Rates</h2>
+        <p>Affordable, reliable & AC cab rental rates for local Kashi sightseeing, airport transfers, and outstation
+          tours.</p>
+      </div>
+
+      <div class="cab-cards-grid">
+
+        <!-- Car Card 1: Sedan -->
+        <div class="cab-card">
+          <div class="cab-card-header">
+            <span class="cab-badge popular">Most Popular</span>
+            <div class="cab-icon-box">
+              <img src="assets/sedan_dzire.png" alt="Sedan Dzire Taxi Icon">
+            </div>
+            <h3>Sedan (Dzire / Etios)</h3>
+            <p class="cab-capacity"><i class="fa-solid fa-users"></i> 4 Passengers &bull; AC &bull; 2 Bags</p>
+          </div>
+
+          <div class="cab-rates-list">
+            <div class="rate-item">
+              <span>Airport Transfer</span>
+              <strong>₹999</strong>
+            </div>
+            <div class="rate-item">
+              <span>Half Day (4 hrs / 40 km)</span>
+              <strong>₹1,299</strong>
+            </div>
+            <div class="rate-item highlight">
+              <span>Full Day (8 hrs / 80 km)</span>
+              <strong>₹1,999</strong>
+            </div>
+            <div class="rate-item">
+              <span>Outstation Rate</span>
+              <strong>₹11/ km</strong>
+            </div>
+          </div>
+
+          <div class="cab-card-footer">
+            <a href="https://wa.me/8858852339?text=Hi%20Kashitriptravels,%20I%20want%20to%20book%20a%20Sedan%20(Dzire/Etios)%20cab"
+              target="_blank" class="btn-cab-book"><i class="fa-brands fa-whatsapp"></i> Book Sedan Cab</a>
+          </div>
+        </div>
+
+        <!-- Car Card 2: SUV Ertiga -->
+        <div class="cab-card">
+          <div class="cab-card-header">
+            <span class="cab-badge family">Family Choice</span>
+            <div class="cab-icon-box">
+              <img src="assets/suv_ertiga.png" alt="SUV Ertiga Taxi Icon">
+            </div>
+            <h3>SUV (Ertiga / Carens)</h3>
+            <p class="cab-capacity"><i class="fa-solid fa-users"></i> 6 Passengers &bull; AC &bull; 3 Bags</p>
+          </div>
+
+          <div class="cab-rates-list">
+            <div class="rate-item">
+              <span>Airport Transfer</span>
+              <strong>₹1,150</strong>
+            </div>
+            <div class="rate-item">
+              <span>Half Day (4 hrs / 40 km)</span>
+              <strong>₹1,799</strong>
+            </div>
+            <div class="rate-item highlight">
+              <span>Full Day (8 hrs / 80 km)</span>
+              <strong>₹2,699</strong>
+            </div>
+            <div class="rate-item">
+              <span>Outstation Rate</span>
+              <strong>₹13 / km</strong>
+            </div>
+          </div>
+
+          <div class="cab-card-footer">
+            <a href="https://wa.me/8858852339?text=Hi%20Kashitriptravels,%20I%20want%20to%20book%20an%20SUV%20(Ertiga)%20cab"
+              target="_blank" class="btn-cab-book"><i class="fa-brands fa-whatsapp"></i> Book SUV Cab</a>
+          </div>
+        </div>
+
+        <!-- Car Card 3: Innova Crysta -->
+        <div class="cab-card featured">
+          <div class="cab-card-header">
+            <span class="cab-badge luxury">Luxury Ride</span>
+            <div class="cab-icon-box">
+              <img src="assets/innova_crysta.jpg" alt="Toyota Innova Crysta Icon">
+            </div>
+            <h3>Innova Crysta</h3>
+            <p class="cab-capacity"><i class="fa-solid fa-users"></i> 7 Passengers &bull; Premium AC &bull; 4 Bags</p>
+          </div>
+
+          <div class="cab-rates-list">
+            <div class="rate-item">
+              <span>Airport Transfer</span>
+              <strong>₹1,999</strong>
+            </div>
+            <div class="rate-item">
+              <span>Half Day (4 hrs / 40 km)</span>
+              <strong>₹2,499</strong>
+            </div>
+            <div class="rate-item highlight">
+              <span>Full Day (8 hrs / 80 km)</span>
+              <strong>₹3,499</strong>
+            </div>
+            <div class="rate-item">
+              <span>Outstation Rate</span>
+              <strong>₹17/ km</strong>
+            </div>
+          </div>
+
+          <div class="cab-card-footer">
+            <a href="https://wa.me/8858852339?text=Hi%20Kashitriptravels,%20I%20want%20to%20book%20an%20Innova%20Crysta%20cab"
+              target="_blank" class="btn-cab-book btn-primary-book"><i class="fa-brands fa-whatsapp"></i> Book Innova
+              Crysta</a>
+          </div>
+        </div>
+
+        <!-- Car Card 4: Tempo Traveller -->
+        <div class="cab-card">
+          <div class="cab-card-header">
+            <span class="cab-badge group">Group Tours</span>
+            <div class="cab-icon-box">
+              <img src="assets/tempo_traveller.png" alt="Tempo Traveller Force Urbania Icon">
+            </div>
+            <h3>Tempo Traveller</h3>
+            <p class="cab-capacity"><i class="fa-solid fa-users"></i> 12-30 Seater &bull; Pushback AC</p>
+          </div>
+
+          <div class="cab-rates-list">
+            <div class="rate-item">
+              <span>Airport Transfer</span>
+              <strong>₹2,999</strong>
+            </div>
+            <div class="rate-item">
+              <span>Half Day (4 hrs / 40 km)</span>
+              <strong>₹3,999</strong>
+            </div>
+            <div class="rate-item highlight">
+              <span>Full Day (8 hrs / 80 km)</span>
+              <strong>₹5,499</strong>
+            </div>
+            <div class="rate-item">
+              <span>Outstation Rate</span>
+              <strong>₹24/ km</strong>
+            </div>
+          </div>
+
+          <div class="cab-card-footer">
+            <a href="https://wa.me/8858852339?text=Hi%20Kashitriptravels,%20I%20want%20to%20book%20a%20Tempo%20Traveller"
+              target="_blank" class="btn-cab-book"><i class="fa-brands fa-whatsapp"></i> Book Tempo Traveller</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cab-features-grid">
+        <div class="cab-feature-card">
+          <i class="fa-solid fa-clock"></i>
+          <h4>24/7 Availability</h4>
+          <p>Instant pickup anywhere in Varanasi & Airport.</p>
+        </div>
+        <div class="cab-feature-card">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h4>Verified Drivers</h4>
+          <p>Courteous, local & highly experienced drivers.</p>
+        </div>
+        <div class="cab-feature-card">
+          <i class="fa-solid fa-tags"></i>
+          <h4>No Hidden Charges</h4>
+          <p>Transparent pricing with toll & parking options.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Travel Booking (Outstation Tours) Section -->
+    <section class="destinations" id="travel-booking">
+      <div class="section-header">
+        <h2>Outstation Travel Booking</h2>
+        <p>Book private AC cabs &amp; guided packages from Varanasi to holy pilgrimage destinations with instant
+          booking.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Card 1: Varanasi to Ayodhya -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="assets/travel_ayodhya.jpg" alt="Varanasi to Ayodhya Tour Cab Booking" loading="lazy">
+            <span class="badge">AC Cab Tour</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Ayodhya Ram Mandir Tour</span>
+            <h3>Varanasi to Ayodhya</h3>
+            <div class="trip-price-tags">
+              <div class="price-tag-item one-way">
+                <span class="tag-label"><i class="fa-solid fa-arrow-right"></i> One Way</span>
+                <span class="tag-price">₹2,999</span>
+              </div>
+              <div class="price-tag-item round-trip">
+                <span class="tag-label"><i class="fa-solid fa-arrows-rotate"></i> Round Trip</span>
+                <span class="tag-price">₹4,499</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn-secondary">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Varanasi to Prayagraj -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="assets/travel_prayagraj.jpg" alt="Varanasi to Prayagraj Triveni Sangam Cab Booking"
+              loading="lazy">
+            <span class="badge">AC Cab Tour</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Triveni Sangam &amp; Fort</span>
+            <h3>Varanasi to Prayagraj</h3>
+            <div class="trip-price-tags">
+              <div class="price-tag-item one-way">
+                <span class="tag-label"><i class="fa-solid fa-arrow-right"></i> One Way</span>
+                <span class="tag-price">₹2,799</span>
+              </div>
+              <div class="price-tag-item round-trip">
+                <span class="tag-label"><i class="fa-solid fa-arrows-rotate"></i> Round Trip</span>
+                <span class="tag-price">₹3,999</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn-secondary">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Varanasi to Gaya -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="assets/travel_gaya.jpg" alt="Varanasi to Gaya Pind Daan Pilgrimage Cab" loading="lazy">
+            <span class="badge">AC Cab Tour</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Pind Daan &amp; Bodhgaya</span>
+            <h3>Varanasi to Gaya</h3>
+            <div class="trip-price-tags">
+              <div class="price-tag-item one-way">
+                <span class="tag-label"><i class="fa-solid fa-arrow-right"></i> One Way</span>
+                <span class="tag-price">₹3,499</span>
+              </div>
+              <div class="price-tag-item round-trip">
+                <span class="tag-label"><i class="fa-solid fa-arrows-rotate"></i> Round Trip</span>
+                <span class="tag-price">₹5,000</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn-secondary">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Varanasi to Vindhyachal -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="assets/travel_vindhyachal.jpg" alt="Varanasi to Vindhyachal Temple Tour Cab" loading="lazy">
+            <span class="badge">AC Cab Tour</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Maa Vindhyavasini Dham</span>
+            <h3>Varanasi to Vindhyachal</h3>
+            <div class="trip-price-tags">
+              <div class="price-tag-item one-way">
+                <span class="tag-label"><i class="fa-solid fa-arrow-right"></i> One Way</span>
+                <span class="tag-price">₹1,499</span>
+              </div>
+              <div class="price-tag-item round-trip">
+                <span class="tag-label"><i class="fa-solid fa-arrows-rotate"></i> Round Trip</span>
+                <span class="tag-price">₹2,199</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn-secondary">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Varanasi to Chitrakoot -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="assets/travel_chitrakoot.jpg" alt="Varanasi to Chitrakoot Ram Ghat Tour" loading="lazy">
+            <span class="badge">AC Cab Tour</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Holy Ram Ghat &amp; Hills</span>
+            <h3>Varanasi to Chitrakoot</h3>
+            <div class="trip-price-tags">
+              <div class="price-tag-item one-way">
+                <span class="tag-label"><i class="fa-solid fa-arrow-right"></i> One Way</span>
+                <span class="tag-price">₹4,999</span>
+              </div>
+              <div class="price-tag-item round-trip">
+                <span class="tag-label"><i class="fa-solid fa-arrows-rotate"></i> Round Trip</span>
+                <span class="tag-price">₹6,500</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn-secondary">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <div class="section-header">
+        <h2>Our Services &amp; Kashi Packages</h2>
+        <p>Explore sacred ghats, divine temple darshan, river boat rides, and authentic Banaras heritage tours.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Card 1: Boat Booking -->
+        <article class="card" data-category="boat">
+          <div class="card-img-container">
+            <img src="assets/card_boat.jpg" alt="Sunrise & Sunset Boat Booking in Varanasi" loading="lazy">
+            <span class="badge">₹999/ Ride</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Ganges River, Varanasi</span>
+            <h3>Boat Booking</h3>
+            <p>Experience peaceful sunrise & sunset boat rides across 84 historic ghats on traditional wooden and motor
+              Bajra boats.</p>
+            <div class="card-footer">
+              <a href="#contact" class="btn-secondary">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Hotel Booking -->
+        <article class="card" data-category="hotel">
+          <div class="card-img-container">
+            <img src="assets/card_hotel.jpg" alt="Heritage Hotel & Stay Booking Varanasi" loading="lazy">
+            <span class="badge">₹1,999 / Night</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Riverside Ghats, Varanasi</span>
+            <h3>Hotel Booking</h3>
+            <p>Book premium riverside heritage hotels, luxury resorts, and comfortable guest houses close to Kashi
+              Vishwanath Dham.</p>
+            <div class="card-footer">
+              <a href="#contact" class="btn-secondary">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Ghat Sightseeing -->
+        <article class="card" data-category="ghat">
+          <div class="card-img-container">
+            <img src="assets/card_ghat.jpg" alt="Ghat Sightseeing Tour Varanasi" loading="lazy">
+            <span class="badge">₹999 / Tour</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> 84 Sacred Ghats, Varanasi</span>
+            <h3>Ghat Sightseeing</h3>
+            <p>Guided walking tours covering Assi Ghat, Dashashwamedh, Manikarnika, and Harishchandra sacred ghats of
+              Kashi.</p>
+            <div class="card-footer">
+              <a href="#contact" class="btn-secondary">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Ganga Aarti -->
+        <article class="card" data-category="temple ghat aarti">
+          <div class="card-img-container">
+            <img src="assets/card_aarti.jpg" alt="Grand Ganga Aarti Experience" loading="lazy">
+            <span class="badge">VIP Reserved</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Dashashwamedh Ghat</span>
+            <h3>Ganga Aarti</h3>
+            <p>Enjoy reserved VIP seating or private boat view of the iconic evening grand Ganga Aarti ritual with
+              sacred fire & chants.</p>
+            <div class="card-footer">
+              <a href="#contact" class="btn-secondary">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Temple Darshan -->
+        <article class="card" data-category="temple">
+          <div class="card-img-container">
+            <img src="assets/card_temple.jpg" alt="Kashi Vishwanath Temple Darshan" loading="lazy">
+            <span class="badge">Sugam Darshan</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Kashi Vishwanath Dham</span>
+            <h3>Temple Darshan</h3>
+            <p>Hassle-free VIP Sugam Darshan assistance for Kashi Vishwanath Dham, Annapurna Temple, Sankat Mochan &
+              Kaal Bhairav.</p>
+            <div class="card-footer">
+              <a href="#contact" class="btn-secondary">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Heritage & Cultural Walk -->
+        <article class="card" data-category="temple heritage ghat">
+          <div class="card-img-container">
+            <img src="assets/card_heritage.jpg" alt="Banaras Heritage & Culture Walk" loading="lazy">
+            <span class="badge">₹2,500/ Day</span>
+          </div>
+          <div class="card-body">
+            <span class="location"><i class="fa-solid fa-location-dot"></i> Old Banaras & Sarnath</span>
+            <h3>Heritage & Culture Walk</h3>
+            <p>Explore ancient Banaras narrow alleys, traditional silk weaving centers, famous local food trails, and
+              Sarnath Stupa.</p>
+            <div class="card-footer">
+              <a href="#contact" class="btn-secondary">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cab Features Grid (Horizontal Row) -->
+
+
+    <section class="testimonials" id="testimonials">
+      <div class="section-header">
+        <h2>What Our Travelers Say</h2>
+        <p>Real stories &amp; authentic reviews from pilgrims and travelers who explored Kashi with us.</p>
+        <button type="button" class="btn-primary write-review-btn" id="openReviewModalBtn">
+          <i class="fa-solid fa-pen-to-square"></i> Write a Review
+        </button>
+      </div>
+
+      <div class="testimonials-grid" id="testimonialsGrid">
+        <!-- Real reviews load here from API -->
+        <div class="no-reviews-placeholder" id="noReviewsMsg">
+          <i class="fa-solid fa-comment-dots"></i>
+          <p>No reviews yet. Be the first to share your experience!</p>
+          <button type="button" class="btn-primary" onclick="document.getElementById('openReviewModalBtn').click()">
+            <i class="fa-solid fa-pen-to-square"></i> Write First Review
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Kashitriptravels Travels Section -->
+    <section class="about-section" id="about">
+      <div class="section-header">
+        <h2>About Kashitriptravels</h2>
+      </div>
+
+      <div class="about-card">
+        <p><strong>Kashitriptravels</strong> is a trusted travel agency and car rental provider based in Varanasi, Uttar
+          Pradesh. Situated near Lanka, Varanasi, we provide complete travel and transportation solutions for tourists,
+          local residents, families, pilgrim groups, and corporate travelers visiting the ancient city of Kashi.</p>
+
+        <p>Our core services include car rental, local taxi service, Varanasi airport transfers, Kashi Darshan
+          transportation, and Varanasi sightseeing. For larger groups, we offer comfortable Tempo Traveller rentals and
+          bus rental options. We also specialize in outstation cab services connecting Varanasi to key nearby
+          destinations such as Ayodhya, Prayagraj, Gaya, Vindhyachal, and Chitrakoot.</p>
+
+        <p>With experienced local drivers, well-maintained vehicles, and round-the-clock customer availability,
+          Kashitriptravels is dedicated to making every journey comfortable, safe, and memorable.</p>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-about">
+        <a href="#" class="logo text-white">
+          <img class="car" src="assets/car.png">
+          <i class="fa-solid fa-plane-departure"></i>Kashitriptravels
+        </a>
+        <p>Making your Kashi, Ayodhya &amp; Prayagraj travel seamless with reliable cabs, hotel bookings, boat rides
+          &amp; 24/7 assistance.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-btn insta"><i
+              class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/8858852339" target="_blank" aria-label="WhatsApp" class="social-btn whatsapp"><i
+              class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:8858852339" aria-label="Phone" class="social-btn phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Services &amp; Packages</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><a href="tel:+918858852339" class="footer-contact-link phone" title="Call +91 8858852339"><i
+              class="fa-solid fa-phone"></i> +91 8858852339</a></p>
+        <p><a
+            href="https://wa.me/918858852339?text=Hello%20Kashitriptravels,%20I%20want%20to%20inquire%20about%20a%20cab/tour%20booking"
+            target="_blank" rel="noopener noreferrer" class="footer-contact-link whatsapp" title="Chat on WhatsApp"><i
+              class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></p>
+        <p><a href="https://instagram.com/kashitriptravels" target="_blank" rel="noopener noreferrer"
+            class="footer-contact-link insta" title="Follow us on Instagram"><i class="fa-brands fa-instagram"></i>
+            @Kashitriptravels</a></p>
+        <p class="footer-contact-location"><i class="fa-solid fa-location-dot"></i> Varanasi, Uttar Pradesh, India</p>
+      </div>
+    </div>
+
+    <!-- Varanasi Ghat Image Banner -->
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kashitriptravels. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- Instant Booking Popup Modal -->
+  <div class="booking-modal-overlay" id="bookingModal" aria-hidden="true">
+    <div class="booking-modal-card">
+
+      <!-- Top Right Corner Close / Back to Site Button -->
+      <button class="modal-close-btn" id="closeModalBtn" aria-label="Close & Go Back to Site">&times;</button>
+
+      <!-- Car Showcase Banner -->
+      <div class="modal-car-showcase">
+        <img src="assets/popup_car.jpg" alt="Varanasi Innova Crysta Luxury Taxi" loading="lazy">
+        <div class="car-badge"><i class="fa-solid fa-bolt text-gold"></i> FOR INSTANT BOOKING</div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body">
+        <h4 class="modal-subtitle">Varanasi's Best Taxi Service — Get Your Cab Allocated Instantly!</h4>
+
+        <!-- Phone Calling Box -->
+        <div class="contact-box call-box">
+          <span class="box-badge badge-orange"><i class="fa-solid fa-phone"></i> TAP TO PLACE CALL</span>
+          <a href="tel:8858852339" class="phone-number text-red">+91 8858852339</a>
+          <p>Click above number to call our booking desk directly now.</p>
+          <a href="tel:8858852339" class="modal-btn btn-orange">
+            <i class="fa-solid fa-phone"></i> CALL NOW FOR INSTANT TAXI
+          </a>
+        </div>
+
+        <!-- WhatsApp Box -->
+        <div class="contact-box whatsapp-box">
+          <span class="box-badge badge-green"><i class="fa-brands fa-whatsapp"></i> CHAT ON WHATSAPP</span>
+          <a href="https://wa.me/8858852339" target="_blank" class="phone-number text-teal">+91 8858852339 &gt;</a>
+          <p>Send a quick text message to get fare details on WhatsApp.</p>
+          <a href="https://wa.me/8858852339" target="_blank" class="modal-btn btn-green">
+            <i class="fa-brands fa-whatsapp"></i> CHAT FOR INSTANT BOOKING
+          </a>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="modal-footer">
+        <span><i class="fa-solid fa-circle-check text-blue"></i> 24/7 Booking</span>
+        <span><i class="fa-solid fa-user-check text-blue"></i> Verified Cars</span>
+        <span><i class="fa-solid fa-tag text-blue"></i> Lowest Fares</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===== BOOKING FORM MODAL ===== -->
+  <div class="booking-form-overlay" id="bookingFormModal" aria-hidden="true">
+    <div class="booking-form-modal-card">
+
+      <!-- Modal Header -->
+      <div class="bfm-header">
+        <div class="bfm-header-left">
+          <div class="bfm-logo-icon"><i class="fa-solid fa-taxi"></i></div>
+          <div>
+            <h3>Book Your Taxi</h3>
+            <p>Varanasi's Trusted Cab Service</p>
+          </div>
+        </div>
+        <button class="bfm-close" id="closeBookingFormBtn" aria-label="Close">&times;</button>
+      </div>
+
+
+      <!-- Form Body -->
+      <div class="bfm-body">
+        <div class="bfm-section-title">
+          <div class="bfm-icon-circle"><i class="fa-solid fa-route"></i></div>
+          <div>
+            <h4>Trip Details</h4>
+            <p>Tell us where you're going</p>
+          </div>
+        </div>
+
+        <form id="bfm-form" onsubmit="event.preventDefault(); submitBookingFormModal();">
+          <div class="bfm-label">SERVICE TYPE</div>
+          <div class="bfm-tabs">
+            <button type="button" class="bfm-tab active" data-type="One Way"><i class="fa-solid fa-arrow-right"></i> ONE
+              WAY</button>
+            <button type="button" class="bfm-tab" data-type="Round Trip"><i class="fa-solid fa-rotate"></i> ROUND
+              TRIP</button>
+            <button type="button" class="bfm-tab" data-type="Local"><i class="fa-solid fa-city"></i> LOCAL</button>
+            <button type="button" class="bfm-tab" data-type="Airport"><i class="fa-solid fa-plane"></i> AIRPORT</button>
+          </div>
+
+          <div class="bfm-fields-grid">
+            <div class="bfm-field">
+              <label><i class="fa-solid fa-location-dot"></i> PICKUP LOCATION *</label>
+              <input type="text" id="bfm-pickup" placeholder="e.g. Varanasi Airport, Hotel Name" required>
+            </div>
+            <div class="bfm-field">
+              <label><i class="fa-solid fa-location-arrow"></i> DROP LOCATION *</label>
+              <input type="text" id="bfm-drop" placeholder="e.g. Dashashwamedh Ghat, Ayodhya" required>
+            </div>
+            <div class="bfm-field">
+              <label><i class="fa-solid fa-calendar-days"></i> PICKUP DATE &amp; TIME *</label>
+              <input type="datetime-local" id="bfm-datetime" required>
+            </div>
+          </div>
+
+          <div class="bfm-field" style="margin-bottom:1.2rem;">
+            <label><i class="fa-solid fa-taxi"></i> SELECT VEHICLE *</label>
+            <select id="bfm-vehicle" required>
+              <option value="Sedan (Dzire/Etios) - Rs.899">Sedan (Dzire / Etios) - Rs.899 / Ride</option>
+              <option value="SUV (Ertiga/Carens) - Rs.1399">SUV (Ertiga / Carens) - Rs.1,399 / Ride</option>
+              <option value="Innova Crysta - Rs.1899">Innova Crysta (Luxury AC) - Rs.1,899 / Ride</option>
+              <option value="Tempo Traveller - Rs.2999">Tempo Traveller (12-17 Seater) - Rs.2,999 / Ride</option>
+            </select>
+          </div>
+
+          <div class="bfm-field" style="margin-bottom:1.2rem;">
+            <label><i class="fa-solid fa-users"></i> NO. OF PASSENGERS *</label>
+            <div class="bfm-passenger-selector">
+              <button type="button" class="bfm-pass-btn" id="bfm-pass-minus" aria-label="Decrease passengers">&#8722;</button>
+              <span class="bfm-pass-count" id="bfm-pass-display">1</span>
+              <span class="bfm-pass-label">Passenger</span>
+              <button type="button" class="bfm-pass-btn" id="bfm-pass-plus" aria-label="Increase passengers">&#43;</button>
+            </div>
+            <input type="hidden" id="bfm-passengers" value="1">
+          </div>
+
+          <div class="bfm-fields-grid">
+            <div class="bfm-field">
+              <label><i class="fa-solid fa-user"></i> YOUR NAME *</label>
+              <input type="text" id="bfm-name" placeholder="Enter full name" required>
+            </div>
+            <div class="bfm-field">
+              <label><i class="fa-solid fa-phone"></i> MOBILE NUMBER (WHATSAPP) *</label>
+              <input type="tel" id="bfm-phone" placeholder="Enter 10 digit mobile number" required>
+            </div>
+          </div>
+
+          <button type="submit" class="bfm-submit-btn">
+            <i class="fa-brands fa-whatsapp"></i> Calculate Fare &amp; Confirm Booking
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Write a Review Modal -->
+  <div class="review-modal-overlay" id="reviewModal" aria-hidden="true">
+    <div class="review-modal-card dark-review-card">
+      <button class="dark-review-close" id="closeReviewModalBtn" aria-label="Close Review Form">&times;</button>
+
+      <form class="dark-review-form" id="reviewForm">
+
+        <!-- Name & Trip (compact row) -->
+        <div class="dark-review-row">
+          <div class="dark-review-field">
+            <input type="text" id="review-name" placeholder="Your name *" required minlength="2">
+          </div>
+          <div class="dark-review-field">
+            <input type="text" id="review-role" placeholder="City / Trip (e.g. Varanasi to Ayodhya)">
+          </div>
+        </div>
+
+        <!-- Star Rating Block -->
+        <div class="dark-rating-block">
+          <h3 class="dark-rating-title">Rate your experience</h3>
+          <p class="dark-rating-hint">Click a star to choose your rating.</p>
+          <div class="dark-stars-row">
+            <div class="css-star-select" id="starRatingSelect">
+              <span class="css-star" data-rating="1">&#9733;</span>
+              <span class="css-star" data-rating="2">&#9733;</span>
+              <span class="css-star" data-rating="3">&#9733;</span>
+              <span class="css-star" data-rating="4">&#9733;</span>
+              <span class="css-star" data-rating="5">&#9733;</span>
+            </div>
+            <span class="dark-rating-counter" id="ratingCounter">0/5</span>
+          </div>
+          <input type="hidden" id="review-rating" value="0">
+        </div>
+
+        <!-- Review Text -->
+        <div class="dark-review-field">
+          <textarea id="review-comment" rows="4" placeholder="Write your review..." required minlength="5"></textarea>
+        </div>
+
+        <button type="submit" class="dark-submit-btn" id="submitReviewBtn">
+          Submit Review
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Toast Notification Container -->
+  <div class="toast-notification" id="toastNotification"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
